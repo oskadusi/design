@@ -1,0 +1,215 @@
+{
+  "name": "OSKADUSI Design System",
+  "organization": "OSIS SMKN 2 Kota Bekasi",
+  "website": "https://oskadusi.web.id",
+  "version": "1.0.0",
+  "fonts": {
+    "sans": {
+      "family": "Plus Jakarta Sans",
+      "fallback": "system-ui, -apple-system, BlinkMacSystemFont, sans-serif",
+      "weights": [400, 500, 600, 700, 800],
+      "css": "'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif"
+    },
+    "mono": {
+      "family": "JetBrains Mono",
+      "fallback": "ui-monospace, SFMono-Regular, Menlo, monospace",
+      "weights": [400, 500, 600],
+      "css": "'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace"
+    }
+  },
+  "spacing": {
+    "1": "4px",
+    "2": "8px",
+    "3": "12px",
+    "4": "16px",
+    "5": "20px",
+    "6": "24px",
+    "8": "32px",
+    "10": "40px",
+    "12": "48px",
+    "16": "64px"
+  },
+  "radii": {
+    "xs": "4px",
+    "sm": "6px",
+    "md": "10px",
+    "lg": "14px",
+    "xl": "20px",
+    "full": "9999px"
+  },
+  "themes": {
+    "osis-solar": {
+      "id": "osis-solar",
+      "name": "OSIS Solar",
+      "subtitleId": "Kuning-Oren Logo OSIS",
+      "subtitleEn": "Golden Amber & Warm Orange",
+      "roleId": "Identitas Utama · Energik & Resmi",
+      "roleEn": "Primary Brand · Energetic & Official",
+      "heritageId": "Diturunkan dari emas hangat LOGO_OSIS.webp (#B4840C, #C09000, #F0C00C) dengan aksen merah terracotta lambang OSIS (#B43C30) di atas netral perkamen dan obsidian hangat.",
+      "heritageEn": "Derived warmly from the authentic LOGO_OSIS.webp gold (#B4840C, #C09000, #F0C00C) and crest terracotta crimson (#B43C30) over warm parchment and obsidian neutrals.",
+      "useCasesId": [
+        "Website resmi OSKADUSI (oskadusi.web.id) & publikasi utama",
+        "Poster acara besar: Classmeet, MPLS, Pensi, dan Open Recruitment",
+        "Identitas resmi, sertifikat, pengumuman penting, dan feed Instagram inti"
+      ],
+      "useCasesEn": [
+        "Official OSKADUSI web flagship (oskadusi.web.id) and core announcements",
+        "Flagship event posters: Classmeet, MPLS, Pensi, and Open Recruitment",
+        "Official identity, certificates, formal notices, and primary Instagram feeds"
+      ],
+      "modes": {
+        "light": {
+          "bg": { "hex": "#FCF9F2", "labelId": "Latar Utama", "group": "surface", "roleId": "Kanvas perkamen hangat halaman (60%)", "roleEn": "Warm ivory page canvas (60%)" },
+          "surface": { "hex": "#FFFFFF", "labelId": "Permukaan Kartu", "group": "surface", "roleId": "Kartu, panel, modal, dan input", "roleEn": "Cards, panels, modals, and inputs" },
+          "surface-subtle": { "hex": "#F5EFE0", "labelId": "Permukaan Lembut", "group": "surface", "roleId": "Section selingan, sidebar, dan strip tab", "roleEn": "Alternate sections, sidebars, tab wells" },
+          "surface-strong": { "hex": "#EAE0C8", "labelId": "Permukaan Tegas", "group": "surface", "roleId": "Hover permukaan dan elemen terseleksi", "roleEn": "Hover surfaces and selected elements" },
+          "border": { "hex": "#DFD2B5", "labelId": "Garis Batas", "group": "surface", "roleId": "Pemisah kartu dan struktur grid 1px", "roleEn": "Card outlines and 1px structural dividers" },
+          "border-strong": { "hex": "#C7B287", "labelId": "Garis Tegas", "group": "surface", "roleId": "Border input fokus dan batas penting", "roleEn": "Interactive input and emphasized borders" },
+          "text": { "hex": "#1C170F", "labelId": "Teks Utama", "group": "surface", "roleId": "Heading dan paragraf utama", "roleEn": "Primary headings and body copy", "contrastAgainst": "bg" },
+          "text-muted": { "hex": "#5C4E38", "labelId": "Teks Sekunder", "group": "surface", "roleId": "Subjudul, deskripsi, dan teks bantu", "roleEn": "Subtitles, descriptions, supporting text", "contrastAgainst": "bg" },
+          "text-subtle": { "hex": "#78684E", "labelId": "Teks Halus", "group": "surface", "roleId": "Metadata, label kecil, dan timestamp", "roleEn": "Metadata, captions, and timestamps", "contrastAgainst": "bg" },
+          "primary": { "hex": "#EB960A", "labelId": "Primary Amber", "group": "brand", "roleId": "Tombol CTA utama dan highlight aktif (pakai teks gelap)", "roleEn": "Primary CTA fill and active highlights (pair with dark ink)" },
+          "primary-hover": { "hex": "#D48204", "labelId": "Primary Hover", "group": "brand", "roleId": "Status hover/pressed pada tombol utama", "roleEn": "Hover/pressed state for primary buttons" },
+          "primary-soft": { "hex": "#FEF2D2", "labelId": "Primary Soft", "group": "brand", "roleId": "Latar badge lembut, chip aktif, dan callout", "roleEn": "Soft badge background, active chips, callouts" },
+          "primary-text": { "hex": "#9A5600", "labelId": "Primary Text", "group": "brand", "roleId": "Tautan, label aksen, dan teks warna merek", "roleEn": "Accessible brand-colored text and links", "contrastAgainst": "primary-soft" },
+          "on-primary": { "hex": "#1A1308", "labelId": "Teks di Primary", "group": "brand", "roleId": "Wajib gelap agar kontras AAA di atas amber", "roleEn": "Mandatory dark espresso ink on amber primary", "contrastAgainst": "primary" },
+          "secondary": { "hex": "#E0B010", "labelId": "Secondary Gold", "group": "brand", "roleId": "Emas logo OSIS untuk elemen sekunder & grafis", "roleEn": "OSIS logo gold for secondary actions and accents" },
+          "secondary-soft": { "hex": "#FDF6DB", "labelId": "Secondary Soft", "group": "brand", "roleId": "Latar sorotan emas ringan", "roleEn": "Soft gold highlight background" },
+          "on-secondary": { "hex": "#1A1308", "labelId": "Teks di Secondary", "group": "brand", "roleId": "Teks gelap kontras tinggi di atas emas", "roleEn": "High-contrast dark ink on secondary gold", "contrastAgainst": "secondary" },
+          "accent": { "hex": "#B43C30", "labelId": "Accent Terracotta", "group": "brand", "roleId": "Merah lambang OSIS untuk aksen penting (10%)", "roleEn": "Authentic crest crimson for selective emphasis (10%)", "contrastAgainst": "surface" },
+          "accent-soft": { "hex": "#FCECE9", "labelId": "Accent Soft", "group": "brand", "roleId": "Latar badge event & penekanan khusus", "roleEn": "Soft event tag and emphasis fill" },
+          "on-accent": { "hex": "#FFFFFF", "labelId": "Teks di Accent", "group": "brand", "roleId": "Teks putih tajam di atas merah terracotta", "roleEn": "Crisp white ink on terracotta accent", "contrastAgainst": "accent" },
+          "success": { "hex": "#1B7548", "labelId": "Berhasil", "group": "status", "roleId": "Konfirmasi sukses, status aktif, selesai", "roleEn": "Success confirmation, active, completed", "contrastAgainst": "bg" },
+          "warning": { "hex": "#A64E00", "labelId": "Peringatan", "group": "status", "roleId": "Pengingat jadwal dan perhatian penting", "roleEn": "Schedule warnings and important cautions", "contrastAgainst": "bg" },
+          "danger": { "hex": "#BD262C", "labelId": "Bahaya / Galat", "group": "status", "roleId": "Validasi error dan aksi destruktif", "roleEn": "Validation errors and destructive actions", "contrastAgainst": "bg" },
+          "info": { "hex": "#1B5E8F", "labelId": "Informasi", "group": "status", "roleId": "Catatan sistem dan pengumuman netral", "roleEn": "System notes and neutral notices", "contrastAgainst": "bg" }
+        },
+        "dark": {
+          "bg": { "hex": "#110E0A", "labelId": "Latar Utama", "group": "surface", "roleId": "Kanvas obsidian hangat (terinspirasi #181818 logo)", "roleEn": "Deep warm obsidian canvas (logo #181818 heritage)" },
+          "surface": { "hex": "#1A150F", "labelId": "Permukaan Kartu", "group": "surface", "roleId": "Kartu, panel, modal, dan input gelap", "roleEn": "Dark cards, panels, modals, and inputs" },
+          "surface-subtle": { "hex": "#241D14", "labelId": "Permukaan Lembut", "group": "surface", "roleId": "Section selingan, sidebar, dan strip tab", "roleEn": "Alternate sections, sidebars, tab wells" },
+          "surface-strong": { "hex": "#30271B", "labelId": "Permukaan Tegas", "group": "surface", "roleId": "Hover permukaan dan elemen terseleksi", "roleEn": "Hover surfaces and selected elements" },
+          "border": { "hex": "#382D1F", "labelId": "Garis Batas", "group": "surface", "roleId": "Pemisah kartu dan struktur grid 1px", "roleEn": "Card outlines and 1px structural dividers" },
+          "border-strong": { "hex": "#54432D", "labelId": "Garis Tegas", "group": "surface", "roleId": "Border input fokus dan batas penting", "roleEn": "Interactive input and emphasized borders" },
+          "text": { "hex": "#F8F3E8", "labelId": "Teks Utama", "group": "surface", "roleId": "Heading dan paragraf putih perkamen hangat", "roleEn": "Warm parchment white headings and body", "contrastAgainst": "bg" },
+          "text-muted": { "hex": "#C4B49A", "labelId": "Teks Sekunder", "group": "surface", "roleId": "Subjudul, deskripsi, dan teks bantu", "roleEn": "Subtitles, descriptions, supporting text", "contrastAgainst": "bg" },
+          "text-subtle": { "hex": "#96856C", "labelId": "Teks Halus", "group": "surface", "roleId": "Metadata, label kecil, dan timestamp", "roleEn": "Metadata, captions, and timestamps", "contrastAgainst": "bg" },
+          "primary": { "hex": "#F5A623", "labelId": "Primary Amber", "group": "brand", "roleId": "Tombol CTA utama bercahaya hangat di mode gelap", "roleEn": "Luminous solar amber CTA for dark surfaces" },
+          "primary-hover": { "hex": "#FFBA42", "labelId": "Primary Hover", "group": "brand", "roleId": "Status hover/pressed pada tombol utama", "roleEn": "Hover/pressed state for primary buttons" },
+          "primary-soft": { "hex": "#2F220D", "labelId": "Primary Soft", "group": "brand", "roleId": "Latar badge lembut, chip aktif, dan callout", "roleEn": "Soft badge background, active chips, callouts" },
+          "primary-text": { "hex": "#FBC356", "labelId": "Primary Text", "group": "brand", "roleId": "Tautan, label aksen, dan teks warna merek", "roleEn": "Accessible brand-colored text and links", "contrastAgainst": "primary-soft" },
+          "on-primary": { "hex": "#161006", "labelId": "Teks di Primary", "group": "brand", "roleId": "Teks obsidian gelap kontras tinggi di atas amber", "roleEn": "High-contrast dark ink on amber primary", "contrastAgainst": "primary" },
+          "secondary": { "hex": "#E8B91A", "labelId": "Secondary Gold", "group": "brand", "roleId": "Emas logo OSIS terang untuk elemen sekunder", "roleEn": "Radiant OSIS logo gold for secondary accents" },
+          "secondary-soft": { "hex": "#2A230D", "labelId": "Secondary Soft", "group": "brand", "roleId": "Latar sorotan emas gelap lembut", "roleEn": "Muted dark gold highlight background" },
+          "on-secondary": { "hex": "#161006", "labelId": "Teks di Secondary", "group": "brand", "roleId": "Teks gelap kontras AAA di atas emas", "roleEn": "AAA-contrast dark ink on secondary gold", "contrastAgainst": "secondary" },
+          "accent": { "hex": "#E05A47", "labelId": "Accent Terracotta", "group": "brand", "roleId": "Terracotta hangat yang diangkat untuk dark mode", "roleEn": "Lifted terracotta coral for dark mode contrast", "contrastAgainst": "surface" },
+          "accent-soft": { "hex": "#331915", "labelId": "Accent Soft", "group": "brand", "roleId": "Latar badge event & penekanan khusus gelap", "roleEn": "Dark soft event tag and emphasis fill" },
+          "on-accent": { "hex": "#160A08", "labelId": "Teks di Accent", "group": "brand", "roleId": "Teks gelap tajam di atas terracotta terang", "roleEn": "Sharp dark ink on lifted terracotta accent", "contrastAgainst": "accent" },
+          "success": { "hex": "#45B97C", "labelId": "Berhasil", "group": "status", "roleId": "Konfirmasi sukses, status aktif, selesai", "roleEn": "Success confirmation, active, completed", "contrastAgainst": "bg" },
+          "warning": { "hex": "#F59E0B", "labelId": "Peringatan", "group": "status", "roleId": "Pengingat jadwal dan perhatian penting", "roleEn": "Schedule warnings and important cautions", "contrastAgainst": "bg" },
+          "danger": { "hex": "#F06060", "labelId": "Bahaya / Galat", "group": "status", "roleId": "Validasi error dan aksi destruktif", "roleEn": "Validation errors and destructive actions", "contrastAgainst": "bg" },
+          "info": { "hex": "#5CA4D9", "labelId": "Informasi", "group": "status", "roleId": "Catatan sistem dan pengumuman netral", "roleEn": "System notes and neutral notices", "contrastAgainst": "bg" }
+        }
+      },
+      "primitives": {
+        "solar-amber": {
+          "50": "#FFFBEB", "100": "#FEF3C7", "200": "#FDE08B", "300": "#FBC34A", "400": "#F5A623", "500": "#EB960A", "600": "#C97504", "700": "#9A5600", "800": "#784106", "900": "#5C3108", "950": "#2E1703"
+        },
+        "osis-gold": {
+          "50": "#FEFCF0", "100": "#FDF6CF", "200": "#F9E896", "300": "#F4D654", "400": "#E8B91A", "500": "#D1A008", "600": "#B4840C", "700": "#8C6409", "800": "#6B4B0A", "900": "#4F3609", "950": "#281A04"
+        },
+        "crest-terracotta": {
+          "50": "#FEF2F0", "100": "#FCE1DC", "200": "#F7BFB6", "300": "#EE9385", "400": "#E05A47", "500": "#C84435", "600": "#B43C30", "700": "#8F2D24", "800": "#6E221B", "900": "#501914", "950": "#290B08"
+        },
+        "warm-neutral": {
+          "50": "#FCF9F2", "100": "#F5EFE0", "200": "#EAE0C8", "300": "#DFD2B5", "400": "#C4B49A", "500": "#96856C", "600": "#78684E", "700": "#5C4E38", "800": "#382D1F", "900": "#241D14", "950": "#110E0A"
+        }
+      }
+    },
+    "oxide-copper": {
+      "id": "oxide-copper",
+      "name": "Oxide Copper",
+      "subtitleId": "Patina Verdigris & Tembaga",
+      "subtitleEn": "Oxidized Patina & Raw Copper",
+      "roleId": "Identitas Alternatif · Editorial & Modern",
+      "roleEn": "Alternative Brand · Editorial & Modern",
+      "heritageId": "Mengambil karakter alami tembaga yang teroksidasi: patina hijau-toska (verdigris) sebagai warna utama yang tenang dan modern, berpadu aksen tembaga hangat di atas netral batu mineral.",
+      "heritageEn": "Inspired by naturally weathered copper: calm, modern verdigris patina as the primary anchor paired with warm raw copper accents over cool mineral chalk and slate neutrals.",
+      "useCasesId": [
+        "Aplikasi e-voting OSKADUSI, portal dokumentasi, dan dashboard internal",
+        "Proyek teknis, laman aspirasi siswa, dan edisi khusus majalah/buletin",
+        "Konten editorial yang menuntut nuansa tenang, presisi, dan kontemporer"
+      ],
+      "useCasesEn": [
+        "OSKADUSI e-voting apps, documentation portals, and internal dashboards",
+        "Technical tools, student aspiration hubs, and special editorial editions",
+        "Editorial content requiring a calm, precise, and contemporary atmosphere"
+      ],
+      "modes": {
+        "light": {
+          "bg": { "hex": "#F4F7F6", "labelId": "Latar Utama", "group": "surface", "roleId": "Kanvas kapur mineral sejuk halaman (60%)", "roleEn": "Cool mineral chalk page canvas (60%)" },
+          "surface": { "hex": "#FFFFFF", "labelId": "Permukaan Kartu", "group": "surface", "roleId": "Kartu, panel, modal, dan input bersih", "roleEn": "Clean studio cards, panels, modals, inputs" },
+          "surface-subtle": { "hex": "#E8F0ED", "labelId": "Permukaan Lembut", "group": "surface", "roleId": "Section selingan, sidebar, dan strip tab", "roleEn": "Alternate sections, sidebars, tab wells" },
+          "surface-strong": { "hex": "#D5E4DF", "labelId": "Permukaan Tegas", "group": "surface", "roleId": "Hover permukaan dan elemen terseleksi", "roleEn": "Hover surfaces and selected elements" },
+          "border": { "hex": "#C5D7D1", "labelId": "Garis Batas", "group": "surface", "roleId": "Pemisah kartu dan struktur grid 1px", "roleEn": "Card outlines and 1px structural dividers" },
+          "border-strong": { "hex": "#9BB8AE", "labelId": "Garis Tegas", "group": "surface", "roleId": "Border input fokus dan batas penting", "roleEn": "Interactive input and emphasized borders" },
+          "text": { "hex": "#101E1C", "labelId": "Teks Utama", "group": "surface", "roleId": "Tinta perunggu-oksidasi gelap untuk heading & isi", "roleEn": "Deep oxidized bronze-ink for headings and body", "contrastAgainst": "bg" },
+          "text-muted": { "hex": "#425B56", "labelId": "Teks Sekunder", "group": "surface", "roleId": "Subjudul, deskripsi, dan teks bantu", "roleEn": "Subtitles, descriptions, supporting text", "contrastAgainst": "bg" },
+          "text-subtle": { "hex": "#546F6A", "labelId": "Teks Halus", "group": "surface", "roleId": "Metadata, label kecil, dan timestamp", "roleEn": "Metadata, captions, and timestamps", "contrastAgainst": "bg" },
+          "primary": { "hex": "#1E6F63", "labelId": "Primary Patina", "group": "brand", "roleId": "Tombol CTA utama hijau-toska patina teroksidasi", "roleEn": "Oxidized verdigris patina primary CTA fill" },
+          "primary-hover": { "hex": "#16574E", "labelId": "Primary Hover", "group": "brand", "roleId": "Status hover/pressed pada tombol patina", "roleEn": "Hover/pressed state for primary patina" },
+          "primary-soft": { "hex": "#DFF2EE", "labelId": "Primary Soft", "group": "brand", "roleId": "Latar badge lembut, chip aktif, dan callout", "roleEn": "Soft patina badge background and callouts" },
+          "primary-text": { "hex": "#15554C", "labelId": "Primary Text", "group": "brand", "roleId": "Tautan, label aksen, dan teks warna patina", "roleEn": "Accessible patina-colored text and links", "contrastAgainst": "primary-soft" },
+          "on-primary": { "hex": "#FFFFFF", "labelId": "Teks di Primary", "group": "brand", "roleId": "Teks putih bersih di atas patina gelap", "roleEn": "Crisp white ink on deep patina primary", "contrastAgainst": "primary" },
+          "secondary": { "hex": "#AE552E", "labelId": "Secondary Copper", "group": "brand", "roleId": "Tembaga mentah untuk aksi sekunder & penyeimbang hangat", "roleEn": "Raw aged copper for warm secondary balance" },
+          "secondary-soft": { "hex": "#FBEBE4", "labelId": "Secondary Soft", "group": "brand", "roleId": "Latar sorotan tembaga ringan", "roleEn": "Soft copper highlight background" },
+          "on-secondary": { "hex": "#FFFFFF", "labelId": "Teks di Secondary", "group": "brand", "roleId": "Teks putih kontras AA di atas tembaga", "roleEn": "AA-contrast white ink on raw copper", "contrastAgainst": "secondary" },
+          "accent": { "hex": "#9C4724", "labelId": "Accent Burnished", "group": "brand", "roleId": "Tembaga bakar pekat untuk aksen fokus (10%)", "roleEn": "Deep burnished copper for focal emphasis (10%)", "contrastAgainst": "surface" },
+          "accent-soft": { "hex": "#F7E5DC", "labelId": "Accent Soft", "group": "brand", "roleId": "Latar badge event & penekanan khusus", "roleEn": "Soft copper tag and emphasis fill" },
+          "on-accent": { "hex": "#FFFFFF", "labelId": "Teks di Accent", "group": "brand", "roleId": "Teks putih tajam di atas tembaga bakar", "roleEn": "Crisp white ink on burnished copper", "contrastAgainst": "accent" },
+          "success": { "hex": "#1E7454", "labelId": "Berhasil", "group": "status", "roleId": "Konfirmasi sukses, status aktif, selesai", "roleEn": "Success confirmation, active, completed", "contrastAgainst": "bg" },
+          "warning": { "hex": "#A86214", "labelId": "Peringatan", "group": "status", "roleId": "Pengingat jadwal dan perhatian penting", "roleEn": "Schedule warnings and important cautions", "contrastAgainst": "bg" },
+          "danger": { "hex": "#B83333", "labelId": "Bahaya / Galat", "group": "status", "roleId": "Validasi error dan aksi destruktif", "roleEn": "Validation errors and destructive actions", "contrastAgainst": "bg" },
+          "info": { "hex": "#24638A", "labelId": "Informasi", "group": "status", "roleId": "Catatan sistem dan pengumuman netral", "roleEn": "System notes and neutral notices", "contrastAgainst": "bg" }
+        },
+        "dark": {
+          "bg": { "hex": "#0C1413", "labelId": "Latar Utama", "group": "surface", "roleId": "Kanvas obsidian patina gelap (60%)", "roleEn": "Deep patina obsidian canvas (60%)" },
+          "surface": { "hex": "#131F1D", "labelId": "Permukaan Kartu", "group": "surface", "roleId": "Kartu, panel, modal, dan input batu gelap", "roleEn": "Dark mineral slate cards, panels, inputs" },
+          "surface-subtle": { "hex": "#1B2C29", "labelId": "Permukaan Lembut", "group": "surface", "roleId": "Section selingan, sidebar, dan strip tab", "roleEn": "Alternate sections, sidebars, tab wells" },
+          "surface-strong": { "hex": "#243A36", "labelId": "Permukaan Tegas", "group": "surface", "roleId": "Hover permukaan dan elemen terseleksi", "roleEn": "Hover surfaces and selected elements" },
+          "border": { "hex": "#283E3A", "labelId": "Garis Batas", "group": "surface", "roleId": "Pemisah kartu dan struktur grid 1px", "roleEn": "Card outlines and 1px structural dividers" },
+          "border-strong": { "hex": "#3E5D57", "labelId": "Garis Tegas", "group": "surface", "roleId": "Border input fokus dan batas penting", "roleEn": "Interactive input and emphasized borders" },
+          "text": { "hex": "#ECF4F2", "labelId": "Teks Utama", "group": "surface", "roleId": "Teks putih kabut mineral jernih", "roleEn": "Crisp mineral mist headings and body", "contrastAgainst": "bg" },
+          "text-muted": { "hex": "#A3BDB7", "labelId": "Teks Sekunder", "group": "surface", "roleId": "Subjudul, deskripsi, dan teks bantu", "roleEn": "Subtitles, descriptions, supporting text", "contrastAgainst": "bg" },
+          "text-subtle": { "hex": "#78968F", "labelId": "Teks Halus", "group": "surface", "roleId": "Metadata, label kecil, dan timestamp", "roleEn": "Metadata, captions, and timestamps", "contrastAgainst": "bg" },
+          "primary": { "hex": "#4FB8A5", "labelId": "Primary Patina", "group": "brand", "roleId": "Patina hijau-toska cerah untuk mode gelap", "roleEn": "Luminous oxidized patina CTA for dark surfaces" },
+          "primary-hover": { "hex": "#68C9B7", "labelId": "Primary Hover", "group": "brand", "roleId": "Status hover/pressed pada tombol patina", "roleEn": "Hover/pressed state for primary patina" },
+          "primary-soft": { "hex": "#132E29", "labelId": "Primary Soft", "group": "brand", "roleId": "Latar badge lembut, chip aktif, dan callout", "roleEn": "Dark soft patina badge background and callouts" },
+          "primary-text": { "hex": "#74D2C1", "labelId": "Primary Text", "group": "brand", "roleId": "Tautan, label aksen, dan teks warna patina", "roleEn": "Accessible patina-colored text and links", "contrastAgainst": "primary-soft" },
+          "on-primary": { "hex": "#081714", "labelId": "Teks di Primary", "group": "brand", "roleId": "Teks gelap kontras AAA di atas patina terang", "roleEn": "AAA-contrast dark ink on bright patina", "contrastAgainst": "primary" },
+          "secondary": { "hex": "#D98258", "labelId": "Secondary Copper", "group": "brand", "roleId": "Tembaga hangat berkilau di atas obsidian patina", "roleEn": "Burnished raw copper glow for dark surfaces" },
+          "secondary-soft": { "hex": "#2F1D14", "labelId": "Secondary Soft", "group": "brand", "roleId": "Latar sorotan tembaga gelap lembut", "roleEn": "Dark soft copper highlight background" },
+          "on-secondary": { "hex": "#1A0D07", "labelId": "Teks di Secondary", "group": "brand", "roleId": "Teks gelap kontras tinggi di atas tembaga", "roleEn": "High-contrast dark ink on secondary copper", "contrastAgainst": "secondary" },
+          "accent": { "hex": "#E6966C", "labelId": "Accent Hammered", "group": "brand", "roleId": "Tembaga tempa hangat untuk aksen selektif", "roleEn": "Warm hammered copper for focal accents", "contrastAgainst": "surface" },
+          "accent-soft": { "hex": "#342015", "labelId": "Accent Soft", "group": "brand", "roleId": "Latar badge event & penekanan khusus gelap", "roleEn": "Dark soft copper tag and emphasis fill" },
+          "on-accent": { "hex": "#1A0D07", "labelId": "Teks di Accent", "group": "brand", "roleId": "Teks gelap tajam di atas tembaga tempa", "roleEn": "Sharp dark ink on hammered copper accent", "contrastAgainst": "accent" },
+          "success": { "hex": "#4BC18D", "labelId": "Berhasil", "group": "status", "roleId": "Konfirmasi sukses, status aktif, selesai", "roleEn": "Success confirmation, active, completed", "contrastAgainst": "bg" },
+          "warning": { "hex": "#E6A548", "labelId": "Peringatan", "group": "status", "roleId": "Pengingat jadwal dan perhatian penting", "roleEn": "Schedule warnings and important cautions", "contrastAgainst": "bg" },
+          "danger": { "hex": "#EE6B6B", "labelId": "Bahaya / Galat", "group": "status", "roleId": "Validasi error dan aksi destruktif", "roleEn": "Validation errors and destructive actions", "contrastAgainst": "bg" },
+          "info": { "hex": "#62AED9", "labelId": "Informasi", "group": "status", "roleId": "Catatan sistem dan pengumuman netral", "roleEn": "System notes and neutral notices", "contrastAgainst": "bg" }
+        }
+      },
+      "primitives": {
+        "patina": {
+          "50": "#F0FAF8", "100": "#D8F2EC", "200": "#B0E4DA", "300": "#7ED1C2", "400": "#4FB8A5", "500": "#2E9685", "600": "#1E6F63", "700": "#15554C", "800": "#12433D", "900": "#0F3531", "950": "#071D1A"
+        },
+        "copper": {
+          "50": "#FDF5F0", "100": "#F9E5DA", "200": "#F2C6B0", "300": "#E69E7C", "400": "#D98258", "500": "#C66A3E", "600": "#AE552E", "700": "#8E4222", "800": "#6E331B", "900": "#512514", "950": "#291108"
+        },
+        "mineral-neutral": {
+          "50": "#F4F7F6", "100": "#E8F0ED", "200": "#D5E4DF", "300": "#C5D7D1", "400": "#A3BDB7", "500": "#78968F", "600": "#546F6A", "700": "#425B56", "800": "#283E3A", "900": "#1B2C29", "950": "#0C1413"
+        }
+      }
+    }
+  }
+}

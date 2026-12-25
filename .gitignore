@@ -1,0 +1,8 @@
+node_modules
+dist
+.svelte-kit
+.DS_Store
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
