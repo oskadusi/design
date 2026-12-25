@@ -52,6 +52,11 @@
       </a>
     </div>
   </div>
+  <p class="container footer-credit">
+    design with love by
+    <a href="https://github.com/whyfren" target="_blank" rel="noreferrer">whyfren</a>
+    (@fren.tsx)
+  </p>
 </footer>
 
 <Toast />
