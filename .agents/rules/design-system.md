@@ -25,12 +25,17 @@ Apply these constraints whenever creating, editing, or reviewing UI components, 
 - Define separation through subtle tonal steps (`--color-surface-subtle`) and 1px hairline borders (`--color-border`), with restrained elevation shadows.
 - Border radii follow `--radius-sm` (`6px`), `--radius-md` (`10px`), `--radius-lg` (`14px`), `--radius-xl` (`20px`), and `--radius-full` for pills/badges.
 
-## 4. Forbidden Aesthetic Clichés
+## 4. Logo Usage & Co-Branding
+- Pull official school, OSIS, department (`RPL`, `TKJ`, `AKL`, `TBSM`, `TEI`, `TET`, `SPW`), and club (`IRMA`, `JC`, `KOPPLING`, `PIK-R`) logos strictly from `tokens/logos.json` and `public/logos/{svg,png}/`.
+- Enforce polarity: `logos/svg/logo-osis-smkn2.svg` (black shield) on light surfaces; `logos/png/logo-osis-smkn2-nobg.png` (transparent, no shield) on dark surfaces.
+- Order co-branded lockups left-to-right: `SMKN 2 Kota Bekasi` → `OSIS SMKN 2` → `Jurusan / SPW / Ekskul`. Keep `>= 25%` clear space; never stretch or recolor official emblems.
+
+## 5. Forbidden Aesthetic Clichés
 - Do NOT use purple/violet accents on dark themes.
 - Do NOT apply glowing colored borders, neon outlines, or gradient text fills on headlines.
 - Do NOT place pulsing-dot biscuit pills above main `<h1>` headlines.
 - Do NOT add grid-line/mesh backgrounds or deep card-inside-card-inside-card nesting.
 
-## 5. Synchronization & Verification
-- Any token edit must keep `tokens/oskadusi-tokens.json`, `tokens/themes.css`, and `.agents/skills/oskadusi-design/references/palettes.md` synchronized.
-- Always run `bun run check:tokens`, `bun run check`, and `bun run build` after modifying tokens or UI code.
+## 6. Synchronization & Verification
+- Any token or logo edit must keep `tokens/oskadusi-tokens.json`, `tokens/themes.css`, `tokens/logos.json`, and `.agents/skills/oskadusi-design/references/` synchronized.
+- Always run `bun run check:tokens`, `bun run check`, and `bun run build` after modifying tokens, logos, or UI code.

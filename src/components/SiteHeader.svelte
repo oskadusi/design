@@ -1,14 +1,15 @@
 <script lang="ts">
+  import { getOsisLogoUrl } from "../lib/logos";
   import { designStore } from "../lib/state.svelte";
   import Icon from "./Icon.svelte";
 
-  const logoUrl = `${import.meta.env.BASE_URL}LOGO_OSIS.webp`;
+  let osisLogoUrl = $derived(getOsisLogoUrl(designStore.mode));
 </script>
 
 <header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="#top" aria-label="OSKADUSI Design System">
-      <img class="brand-logo" src={logoUrl} alt="Logo OSIS SMKN 2 Kota Bekasi" />
+      <img class="brand-logo" src={osisLogoUrl} alt="Logo OSIS SMKN 2 Kota Bekasi" />
       <span class="brand-text">
         <span class="brand-name">OSKADUSI Design</span>
         <span class="brand-sub">SMKN 2 BEKASI · v1.0</span>
@@ -19,6 +20,7 @@
       <a class="nav-link" href="#palet">Palet</a>
       <a class="nav-link" href="#bandingkan">Bandingkan</a>
       <a class="nav-link" href="#mockup">Mockup</a>
+      <a class="nav-link" href="#logo">Logo</a>
       <a class="nav-link" href="#export">Export</a>
       <a class="nav-link" href="#agent">.agents</a>
     </nav>

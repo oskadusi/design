@@ -14,16 +14,22 @@
 │           └── references/
 │               ├── palettes.md
 │               ├── typography-and-layout.md
-│               └── components-and-social.md
+│               ├── components-and-social.md
+│               └── logos.md
 ├── tokens/
-│   ├── oskadusi-tokens.json   # Single source of truth
+│   ├── oskadusi-tokens.json   # Single source of truth (colors)
+│   ├── logos.json             # Manifest of 15 official logos
 │   └── themes.css             # CSS variables (4 variants)
+├── public/
+│   └── logos/
+│       ├── svg/               # 14 official vector SVGs
+│       └── png/               # 15 transparent HD PNGs
 └── scripts/
-    └── check-tokens.mjs       # Parity & WCAG CI check`;
+    └── check-tokens.mjs       # Parity, logos & WCAG CI check`;
 
   let activeTheme = $derived(getTheme(designStore.theme));
   let agentPrompt = $derived(
-    `Follow the official OSKADUSI design system in oskadusi/design (AGENTS.md and .agents/skills/oskadusi-design/SKILL.md).\n\nUse theme "${designStore.theme}" (${activeTheme.name}) with ${designStore.mode} mode tokens from tokens/oskadusi-tokens.json and tokens/themes.css.\n- Fonts: Plus Jakarta Sans (UI/display) + JetBrains Mono (tokens/code).\n- Ratio: 60% neutral canvas, 30% primary, 10% accent.\n- Keep WCAG 2.1 AA/AAA contrast (on OSIS Solar primary amber buttons, always use dark espresso ink --color-on-primary, never white).\n- Avoid clichés: no purple-on-dark, no glowing borders, no gradient headline fills, no pulsing pills above headlines.`
+    `Follow the official OSKADUSI design system in oskadusi/design (AGENTS.md and .agents/skills/oskadusi-design/SKILL.md).\n\nUse theme "${designStore.theme}" (${activeTheme.name}) with ${designStore.mode} mode tokens from tokens/oskadusi-tokens.json and tokens/themes.css.\n- Fonts: Plus Jakarta Sans (UI/display) + JetBrains Mono (tokens/code).\n- Ratio: 60% neutral canvas, 30% primary, 10% accent.\n- Keep WCAG 2.1 AA/AAA contrast (on OSIS Solar primary amber buttons, always use dark espresso ink --color-on-primary, never white).\n- Logos: Read tokens/logos.json and public/logos/. Place SMKN 2 (logo-smkn2.svg) on the left, OSIS SMKN 2 next (logo-osis-smkn2.svg on light surfaces, logo-osis-smkn2-nobg.png on dark surfaces), and any jurusan/ekskul logo on the right.\n- Avoid clichés: no purple-on-dark, no glowing borders, no gradient headline fills, no pulsing pills above headlines.`
   );
 
   function copyPrompt() {
@@ -36,11 +42,11 @@
     <div class="section-header">
       <div class="section-heading">
         <span class="kicker">PANDUAN AI AGENT · .AGENTS/ &amp; AGENTS.MD</span>
-        <h2 class="section-title">Agen AI Otomatis Paham Acuan OSKADUSI</h2>
+        <h2 class="section-title">Agen AI Otomatis Paham Warna &amp; Logo OSKADUSI</h2>
         <p class="section-subtitle">
           Repo ini sudah dilengkapi <code>AGENTS.md</code>, aturan <code>.agents/rules/</code>, dan
           skill <code>.agents/skills/oskadusi-design/</code> berbahasa Inggris teknis yang merujuk
-          langsung ke file token resmi.
+          langsung ke <code>tokens/oskadusi-tokens.json</code> dan <code>tokens/logos.json</code>.
         </p>
       </div>
     </div>
@@ -56,12 +62,12 @@
 
         <ul class="rule-list">
           <li>
-            <strong>Satu sumber kebenaran:</strong> agen membaca <code>tokens/oskadusi-tokens.json</code>
-            dan <code>tokens/themes.css</code> tanpa menebak kode hex.
+            <strong>Satu sumber kebenaran:</strong> agen membaca <code>tokens/oskadusi-tokens.json</code>,
+            <code>tokens/logos.json</code>, dan <code>tokens/themes.css</code> tanpa menebak.
           </li>
           <li>
-            <strong>Guardrail kontras otomatis:</strong> skrip <code>bun run check:tokens</code>
-            memastikan paritas JSON-CSS dan kelulusan WCAG 2.1 di keempat varian.
+            <strong>Guardrail otomatis:</strong> skrip <code>bun run check:tokens</code>
+            memastikan paritas JSON-CSS, seluruh 15 file logo valid (&lt; 5 MB), dan kontras WCAG 2.1.
           </li>
           <li>
             <strong>Kompatibel lintas repo:</strong> siap diacu oleh <code>oskadusi/oskadusi</code>,
@@ -81,7 +87,7 @@
 
         <p style="font-size: 13.5px; color: var(--color-text-muted);">
           Salin prompt ini saat memulai halaman web baru, komponen Svelte/React, atau aset desain
-          bersama AI agent agar warna dan tipografi langsung konsisten.
+          bersama AI agent agar warna, tipografi, dan pemilihan logo langsung konsisten.
         </p>
 
         <div class="prompt-box">{agentPrompt}</div>

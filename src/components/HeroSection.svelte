@@ -1,11 +1,13 @@
 <script lang="ts">
   import { formatColor, getReadableInk } from "../lib/color";
   import { downloadSvg, generateHexList, generatePaletteCardSvg } from "../lib/exporters";
+  import { getOsisLogoUrl, getSchoolLogoUrl } from "../lib/logos";
   import { designStore } from "../lib/state.svelte";
   import { getModeTokens, getTheme } from "../lib/tokens";
   import Icon from "./Icon.svelte";
 
-  const logoUrl = `${import.meta.env.BASE_URL}LOGO_OSIS.webp`;
+  const schoolLogoUrl = getSchoolLogoUrl();
+  let osisLogoUrl = $derived(getOsisLogoUrl(designStore.mode));
 
   let activeTheme = $derived(getTheme(designStore.theme));
   let tokens = $derived(getModeTokens(designStore.theme, designStore.mode));
@@ -52,7 +54,7 @@
         Satu sumber kebenaran untuk tim desain grafis, pengembang web, dan AI agent di seluruh
         ekosistem OSKADUSI. Pilih tema <strong>OSIS Solar</strong> atau
         <strong>Oxide Copper</strong>, salin kode warna instan, uji mockup langsung, dan unduh
-        Palette Card siap pakai.
+        15 logo resmi SVG/PNG beserta Palette Card siap pakai.
       </p>
 
       <div class="hero-actions">
@@ -60,13 +62,13 @@
           <Icon name="palette" size={16} />
           Jelajahi Palet
         </a>
-        <a class="btn btn-outline" href="#export">
-          <Icon name="code" size={16} />
-          Salin Token
+        <a class="btn btn-outline" href="#logo">
+          <Icon name="download" size={16} />
+          Unduh Logo (15)
         </a>
         <button id="btn-hero-download-card" type="button" class="btn btn-ghost" onclick={quickDownloadCard}>
-          <Icon name="download" size={16} />
-          Unduh Palette Card
+          <Icon name="code" size={16} />
+          Palette Card
         </button>
       </div>
 
@@ -76,8 +78,8 @@
           <span class="meta-lbl">Light &amp; Dark terverifikasi WCAG</span>
         </div>
         <div class="meta-item">
-          <span class="meta-val">Plus Jakarta Sans</span>
-          <span class="meta-lbl">+ JetBrains Mono untuk token</span>
+          <span class="meta-val">15 Logo Resmi</span>
+          <span class="meta-lbl">SVG vektor &amp; PNG HD siap unduh</span>
         </div>
         <div class="meta-item">
           <span class="meta-val">.agents/ &amp; AGENTS.md</span>
@@ -105,7 +107,11 @@
       <div class="specimen-body">
         <div class="specimen-top">
           <div class="specimen-crest">
-            <img src={logoUrl} alt="Lambang OSIS" />
+            <div class="logo-lockup" aria-label="SMKN 2 Kota Bekasi dan OSIS SMKN 2">
+              <img src={schoolLogoUrl} alt="Logo SMKN 2 Kota Bekasi" />
+              <span class="logo-divider" aria-hidden="true"></span>
+              <img src={osisLogoUrl} alt="Logo OSIS SMKN 2 Kota Bekasi" />
+            </div>
             <div>
               <div class="specimen-name">{activeTheme.name}</div>
               <div class="specimen-role">

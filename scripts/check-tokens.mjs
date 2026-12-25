@@ -62,6 +62,7 @@ const requiredDocs = [
   ".agents/skills/oskadusi-design/references/palettes.md",
   ".agents/skills/oskadusi-design/references/typography-and-layout.md",
   ".agents/skills/oskadusi-design/references/components-and-social.md",
+  ".agents/skills/oskadusi-design/references/logos.md",
 ];
 
 let failed = false;
@@ -128,6 +129,45 @@ for (const [themeId, theme] of Object.entries(tokensJson.themes)) {
   }
 }
 
+console.log("\nChecking official logo manifest (tokens/logos.json)...\n");
+const logosPath = resolve(root, "tokens/logos.json");
+const MAX_ASSET_BYTES = 5 * 1024 * 1024;
+if (!existsSync(logosPath)) {
+  console.error("FAIL missing tokens/logos.json");
+  failed = true;
+} else {
+  const logosJson = JSON.parse(readFileSync(logosPath, "utf8"));
+  let logoErrors = 0;
+  for (const entry of logosJson.logos) {
+    const checkList = [
+      entry.svgPath,
+      entry.pngPath,
+      entry.previewPath,
+    ].filter(Boolean);
+    for (const rel of checkList) {
+      const full = resolve(root, "public", rel);
+      if (!existsSync(full)) {
+        console.error(`FAIL logo [${entry.id}] missing: public/${rel}`);
+        logoErrors++;
+        failed = true;
+      } else {
+        const size = statSync(full).size;
+        if (size === 0 || size > MAX_ASSET_BYTES) {
+          console.error(`FAIL logo [${entry.id}] invalid size (${size} bytes): public/${rel}`);
+          logoErrors++;
+          failed = true;
+        }
+      }
+    }
+  }
+  if (logoErrors === 0) {
+    const svgCount = logosJson.logos.filter((l) => l.svgPath).length;
+    console.log(
+      `PASS tokens/logos.json (${logosJson.logos.length} logos, ${svgCount} SVGs, ${logosJson.logos.length} PNGs, all < 5 MB)`
+    );
+  }
+}
+
 console.log("\nChecking agent guideline files...\n");
 for (const rel of requiredDocs) {
   const full = resolve(root, rel);
@@ -144,4 +184,4 @@ if (failed) {
   process.exit(1);
 }
 
-console.log("\nAll OSKADUSI design tokens, WCAG checks, and agent docs PASSED.");
+console.log("\nAll OSKADUSI design tokens, logos, WCAG checks, and agent docs PASSED.");

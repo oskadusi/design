@@ -55,8 +55,10 @@ Example JSX with safe contrast:
 - Prefer **`oxide-copper`** for e-voting reminders, editorial threads, and technical/system notices.
 - Export vector SVG posters directly from the **Poster & Feed IG** tab on the design hub for import into Figma, Illustrator, or Canva.
 
-## 4. `LOGO_OSIS.webp` Usage Guidelines
+## 4. Official Logo Kit & Co-Branding Guidelines
 
-- Source file: `public/LOGO_OSIS.webp` (transparent emblem with gold laurel & crest).
-- On light backgrounds (`#FCF9F2`, `#FFFFFF`, `#F4F7F6`), place the logo inside a subtle dark rounded container (`#141210`, `padding: 3px–5px`, `border-radius: 6px–10px`) to preserve edge sharpness and high figure-ground contrast.
-- Never distort aspect ratio, recolor the official emblem, or place it on busy photography without a solid/scrimmed container.
+- Canonical manifest: `tokens/logos.json` (`15` official logos across `public/logos/svg/` and `public/logos/png/`).
+- **Polarity rule:** Use `logos/svg/logo-osis-smkn2.svg` (black shield) on light surfaces and `logos/png/logo-osis-smkn2-nobg.png` (transparent, no shield) on dark surfaces.
+- **Co-branding order:** Left-to-right `SMKN 2 Kota Bekasi` (`logo-smkn2.svg`) → divider → `OSIS SMKN 2` → optional `Jurusan / SPW / Ekskul` logo(s).
+- Never distort aspect ratio, recolor official emblems, or place them on busy photography without a solid/scrimmed container.
+- For complete per-logo paths, usage notes, and tracing credits, read [logos.md](./logos.md).

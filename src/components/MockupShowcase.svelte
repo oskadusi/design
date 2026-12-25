@@ -5,11 +5,22 @@
     POSTER_PRESETS,
     type PosterPresetId,
   } from "../lib/exporters";
+  import { assetUrl, getOsisLogoUrl, getSchoolLogoUrl } from "../lib/logos";
   import { designStore } from "../lib/state.svelte";
   import { getTheme } from "../lib/tokens";
   import Icon from "./Icon.svelte";
 
-  const logoUrl = `${import.meta.env.BASE_URL}LOGO_OSIS.webp`;
+  const schoolLogoUrl = getSchoolLogoUrl();
+  let osisLogoUrl = $derived(getOsisLogoUrl(designStore.mode));
+
+  const jurusanStrip = [
+    { short: "RPL", path: "logos/svg/logo-rpl.svg" },
+    { short: "TKJ", path: "logos/svg/logo-tkj.svg" },
+    { short: "AKL", path: "logos/svg/logo-akl.svg" },
+    { short: "TBSM", path: "logos/svg/logo-tbsm.svg" },
+    { short: "TEI", path: "logos/svg/logo-tei.svg" },
+    { short: "TET", path: "logos/svg/logo-tet.svg" },
+  ];
 
   let activeTab = $state<"landing" | "poster" | "uikit">("landing");
   let inspectTokens = $state(false);
@@ -177,7 +188,11 @@
 
         <div class="mock-nav">
           <div class="mock-nav-brand">
-            <img src={logoUrl} alt="Logo OSIS" />
+            <div class="logo-lockup lockup-sm">
+              <img src={schoolLogoUrl} alt="Logo SMKN 2 Kota Bekasi" />
+              <span class="logo-divider" aria-hidden="true"></span>
+              <img src={osisLogoUrl} alt="Logo OSIS SMKN 2 Kota Bekasi" />
+            </div>
             <span>OSKADUSI</span>
             {#if inspectTokens}
               <span class="token-pin">--color-surface</span>
@@ -304,8 +319,12 @@
 
             <div class="ig-feed-top">
               <div>
-                <div style="display: flex; align-items: center; gap: 10px;">
-                  <img class="ig-feed-logo" src={logoUrl} alt="Logo OSIS" />
+                <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+                  <div class="logo-lockup lockup-md">
+                    <img src={schoolLogoUrl} alt="Logo SMKN 2 Kota Bekasi" />
+                    <span class="logo-divider" aria-hidden="true"></span>
+                    <img src={osisLogoUrl} alt="Logo OSIS SMKN 2 Kota Bekasi" />
+                  </div>
                   <span class="badge badge-neutral mono">{activePreset.code}</span>
                   {#if inspectTokens}
                     <span class="token-pin">--color-bg</span>
@@ -333,6 +352,16 @@
                 </span>
               </h3>
               <p class="ig-sub">{activePreset.subtitle}</p>
+              {#if posterPresetId === "mpls"}
+                <div class="mpls-jurusan-strip" aria-label="6 Logo Jurusan SMKN 2 Kota Bekasi">
+                  {#each jurusanStrip as jur (jur.short)}
+                    <div class="mpls-jurusan-item" title={jur.short}>
+                      <img src={assetUrl(jur.path)} alt="Logo {jur.short}" />
+                      <span>{jur.short}</span>
+                    </div>
+                  {/each}
+                </div>
+              {/if}
             </div>
 
             <div class="ig-meta-strip">
@@ -381,11 +410,11 @@
                     <span class="token-pin">--color-accent-soft</span>
                   {/if}
                 </span>
-                <img
-                  src={logoUrl}
-                  alt="Logo OSIS"
-                  style="width: 30px; height: 30px; object-fit: contain; background: #141210; padding: 3px; border-radius: 7px;"
-                />
+                <div class="logo-lockup lockup-xs">
+                  <img src={schoolLogoUrl} alt="Logo SMKN 2 Kota Bekasi" />
+                  <span class="logo-divider" aria-hidden="true"></span>
+                  <img src={osisLogoUrl} alt="Logo OSIS SMKN 2 Kota Bekasi" />
+                </div>
               </div>
 
               <span class="kicker" style="font-size: 10px; margin-bottom: 6px;">{activePreset.eyebrow}</span>
